@@ -53,15 +53,15 @@ Kullanıcıların Çorba, Ana Yemek, Tatlı ve Kahvaltı kategorilerinde 12 ger�
 | Skip-link ("İçeriğe geç") | `index.html` | 16 |
 | Doğrulama nitelikli iletişim formu (`required`, `type="email"`, `minlength`, `pattern`, `select`, `textarea`) | `iletisim.html` | 95, 104–156 |
 | Görsellerde anlamlı `alt` metni ve `loading="lazy"` | `index.html` / `js/main.js` | 85 / 253–255 |
-| Tek harici stil dosyası | `css/style.css` | 1–1329 |
+| Tek harici stil dosyası | `css/style.css` | 1–1334 |
 | CSS değişkenleri (`:root`) ve karanlık tema (`[data-theme="dark"]`) | `css/style.css` | 6–49, 51–78 |
 | Flexbox kullanımı | `css/style.css` | 92, 233, 268, 308, 414 |
 | CSS Grid kullanımı | `css/style.css` | 389, 495, 632, 976 |
-| En az 2 kırılma noktalı medya sorgusu (mobile-first: tablet & masaüstü) | `css/style.css` | 1200, 1275 |
-| Mobilde açılıp kapanan hamburger menü (`classList` ile) | `css/style.css` / `js/main.js` | 1160–1193 / 83–114 |
-| Geçiş (`transition`) ve `@keyframes` animasyonları | `css/style.css` | 100, 204–219 |
-| `:hover` ve `:focus-visible` durumları | `css/style.css` | 148, 160 |
-| Hareket azaltma tercihi (`prefers-reduced-motion`) | `css/style.css` | 1312–1329 |
+| En az 2 kırılma noktalı medya sorgusu (mobile-first: tablet & masaüstü) | `css/style.css` | 1205, 1280 |
+| Mobilde açılıp kapanan hamburger menü (`classList` ile) | `css/style.css` / `js/main.js` | 1165–1198 / 83–114 |
+| Geçiş (`transition`) ve `@keyframes` animasyonları | `css/style.css` | 100, 205–220 |
+| `:hover`, `:focus` ve `:focus-visible` durumları | `css/style.css` | 148, 160–164 |
+| Hareket azaltma tercihi (`prefers-reduced-motion`) | `css/style.css` | 1317–1334 |
 | Harici JS dosyaları (`defer` ile; tema başlatıcı `head` içinde) | `index.html` | 12, 187–190 |
 | `addEventListener` ile çoklu olay (`click`, `submit`, `input`, `change`, `keydown`) | `js/tarifler.js` / `js/form.js` / `js/main.js` | 190, 198, 431, 436 / 190 / 70, 97 |
 | JSON verisinden `createElement` ve `textContent` ile dinamik kart oluşturma | `js/main.js` | 13–21, 249–335 |
@@ -83,11 +83,12 @@ Kullanıcıların Çorba, Ana Yemek, Tatlı ve Kahvaltı kategorilerinde 12 ger�
 | Başa dön butonu | `index.html` / `js/main.js` | 170 / 117–133 |
 | Özel SVG illüstrasyonlar (14 adet) | `img/*.svg` | Tümü |
 
-## Kullanılan Veri Kaynağı
+## Kullanılan API
 
-- Bu proje harici bir API veya API anahtarı **kullanmaz**.
-- Tüm tarif verileri proje kökündeki yerel **`data.json`** dosyasından `fetch` ile okunur (4 kategoriden 3'er adet, toplam 12 Türk mutfağı tarifi).
-- Site zip dosyasından çıkarılıp `index.html` çift tıklanarak (`file://`) açıldığında tarayıcıların CORS/dosya kısıtlaması nedeniyle `fetch` çalışmayabilir. Yalnızca bu durumda `js/yedek-veri.js` içindeki yedek kopya devreye girer ve ekranda `"Yedek veri kullanılıyor."` bilgi notu gösterilir. HTTP/HTTPS sunucularında yedek veri devreye girmez.
+Harici API kullanılmamaktadır. Tarif verisi projedeki yerel `data.json` dosyasından `fetch` ile okunur. Anahtar gerektiren bir servis yoktur.
+
+- `data.json` dosyası 4 kategoriden 3'er adet olmak üzere toplam 12 Türk mutfağı tarifi içerir.
+- Site zip dosyasından çıkarılıp `index.html` çift tıklanarak (`file://`) açıldığında tarayıcıların dosya kısıtlaması nedeniyle `fetch` çalışmayabilir. Yalnızca bu durumda `js/yedek-veri.js` içindeki yedek kopya devreye girer ve ekranda `"Yedek veri kullanılıyor."` bilgi notu gösterilir. HTTP/HTTPS sunucularında yedek veri devreye girmez.
 - Hata ekranını test etmek için URL sonuna `?hata=1` ekleyebilirsiniz (ör. `tarifler.html?hata=1`).
 
 ## Ekran Görüntüleri

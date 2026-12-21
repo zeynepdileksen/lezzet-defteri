@@ -157,6 +157,7 @@ textarea {
   color: inherit;
 }
 
+:focus,
 :focus-visible {
   outline: 3px solid var(--renk-odak);
   outline-offset: 2px;
@@ -981,6 +982,8 @@ body.modal-acik {
 
 .iletisim-bilgi,
 .iletisim-form {
+  min-width: 0;
+  max-width: 100%;
   padding: var(--bosluk-lg);
   border-radius: var(--yaricap-md);
   background-color: var(--renk-yuzey);
@@ -1000,6 +1003,8 @@ body.modal-acik {
 .bilgi-listesi li {
   display: flex;
   flex-direction: column;
+  min-width: 0;
+  overflow-wrap: anywhere;
   padding: var(--bosluk-sm) var(--bosluk-md);
   border-radius: var(--yaricap-sm);
   background-color: var(--renk-yuzey-yumusak);
