@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İletişim — Lezzet Defteri</title>
+  <meta name="description" content="Tarif önerilerinizi, sorularınızı veya görüşlerinizi Lezzet Defteri ile paylaşın.">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="js/tema-baslat.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#ana-icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="kapsayici header-ic">
+      <a class="logo" href="index.html" aria-label="Lezzet Defteri Ana Sayfa">
+        <span class="logo-ikon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 11h16a8 8 0 0 1-16 0Z"></path>
+            <path d="M8 7c0-1.5 1-2 1-3"></path>
+            <path d="M12 7c0-1.5 1-2 1-3"></path>
+            <path d="M16 7c0-1.5 1-2 1-3"></path>
+            <path d="M6 19h12"></path>
+          </svg>
+        </span>
+        <span class="logo-metin">Lezzet Defteri</span>
+      </a>
+
+      <nav class="ana-nav" id="ana-nav" aria-label="Ana menü">
+        <ul class="nav-liste">
+          <li><a class="nav-link" href="index.html">Ana Sayfa</a></li>
+          <li><a class="nav-link" href="tarifler.html">Tarifler</a></li>
+          <li><a class="nav-link" href="favoriler.html">Favoriler</a></li>
+          <li><a class="nav-link" href="iletisim.html" aria-current="page">İletişim</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-aksiyonlar">
+        <button type="button" class="ikon-btn tema-btn" id="tema-btn" aria-label="Karanlık temaya geç" aria-pressed="false">
+          <svg class="ikon-ay" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"></path>
+          </svg>
+          <svg class="ikon-gunes" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="ikon-btn menu-btn" id="menu-btn" aria-label="Menüyü aç veya kapat" aria-expanded="false" aria-controls="ana-nav">
+          <svg class="ikon-menu" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="ikon-kapat" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="ana-icerik">
+    <section class="sayfa-baslik">
+      <div class="kapsayici">
+        <h1>İletişim</h1>
+        <p>Tarif öneriniz, geri bildiriminiz veya bir sorunuz varsa bize yazabilirsiniz.</p>
+      </div>
+    </section>
+
+    <section class="bolum" aria-label="İletişim formu ve bilgiler">
+      <div class="kapsayici iletisim-duzen">
+        <article class="iletisim-bilgi">
+          <h2>Bize Ulaşın</h2>
+          <p>Yazmaya başladığınızda mesajınız otomatik olarak taslak şeklinde tarayıcınızda saklanır. Sayfayı yenileseniz bile yazdıklarınız kaybolmaz.</p>
+          <ul class="bilgi-listesi">
+            <li>
+              <strong>E-posta</strong>
+              <span>merhaba@lezzetdefteri.example</span>
+            </li>
+            <li>
+              <strong>Çalışma Saatleri</strong>
+              <span>Hafta içi 09:00 – 18:00</span>
+            </li>
+            <li>
+              <strong>Konum</strong>
+              <span>İstanbul, Türkiye</span>
+            </li>
+          </ul>
+          <p class="taslak-not" id="taslak-bilgi" aria-live="polite"></p>
+        </article>
+
+        <form class="iletisim-form" id="iletisim-form" novalidate>
+          <h2>Mesaj Gönderin</h2>
+
+          <div class="form-basari" id="form-basari" role="status" aria-live="polite" hidden></div>
+
+          <div class="form-grup">
+            <label for="ad-soyad">Ad Soyad</label>
+            <input
+              type="text"
+              id="ad-soyad"
+              name="adSoyad"
+              required
+              minlength="3"
+              maxlength="80"
+              pattern="^[A-Za-zÇçĞğİıÖöŞşÜü\s]+$"
+              autocomplete="name"
+              placeholder="Örn. Ayşe Yılmaz"
+              aria-describedby="ad-soyad-hata"
+            >
+            <p class="alan-hata" id="ad-soyad-hata" aria-live="polite"></p>
+          </div>
+
+          <div class="form-grup">
+            <label for="eposta">E-posta</label>
+            <input
+              type="email"
+              id="eposta"
+              name="eposta"
+              required
+              maxlength="120"
+              autocomplete="email"
+              placeholder="ornek@eposta.com"
+              aria-describedby="eposta-hata"
+            >
+            <p class="alan-hata" id="eposta-hata" aria-live="polite"></p>
+          </div>
+
+          <div class="form-grup">
+            <label for="konu">Konu</label>
+            <select id="konu" name="konu" required aria-describedby="konu-hata">
+              <option value="">Bir konu seçiniz</option>
+              <option value="Tarif Önerisi">Tarif Önerisi</option>
+              <option value="Hata Bildirimi">Hata Bildirimi</option>
+              <option value="İş Birliği">İş Birliği</option>
+              <option value="Genel Soru">Genel Soru</option>
+            </select>
+            <p class="alan-hata" id="konu-hata" aria-live="polite"></p>
+          </div>
+
+          <div class="form-grup">
+            <label for="mesaj">Mesaj</label>
+            <textarea
+              id="mesaj"
+              name="mesaj"
+              rows="5"
+              required
+              minlength="10"
+              maxlength="1000"
+              placeholder="Mesajınızı en az 10 karakter olacak şekilde yazın..."
+              aria-describedby="mesaj-hata"
+            ></textarea>
+            <p class="alan-hata" id="mesaj-hata" aria-live="polite"></p>
+          </div>
+
+          <div class="form-aksiyonlar">
+            <button type="submit" class="btn btn-birincil">Mesajı Gönder</button>
+            <button type="button" class="btn btn-ikincil" id="taslak-temizle-btn">Formu Temizle</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="kapsayici footer-ic">
+      <div class="footer-marka">
+        <a class="logo" href="index.html">
+          <span class="logo-ikon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 11h16a8 8 0 0 1-16 0Z"></path>
+              <path d="M8 7c0-1.5 1-2 1-3"></path>
+              <path d="M12 7c0-1.5 1-2 1-3"></path>
+              <path d="M16 7c0-1.5 1-2 1-3"></path>
+              <path d="M6 19h12"></path>
+            </svg>
+          </span>
+          <span class="logo-metin">Lezzet Defteri</span>
+        </a>
+        <p class="footer-not">CEN303 Web Mobil Programlama Final Projesi — Saf HTML, CSS ve JavaScript ile hazırlanmıştır.</p>
+      </div>
+      <nav aria-label="Alt menü">
+        <ul class="footer-linkler">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="tarifler.html">Tarifler</a></li>
+          <li><a href="favoriler.html">Favoriler</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <p class="footer-telif">© 2026 Lezzet Defteri · Tüm hakları saklıdır.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="basa-don" id="basa-don-btn" aria-label="Sayfanın başına dön">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <script src="js/storage.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/form.js" defer></script>
+</body>
+</html>
