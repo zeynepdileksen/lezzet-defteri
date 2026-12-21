@@ -1,0 +1,16 @@
+# PDF ödev dosyası depoya eklenmez
+*.pdf
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editör ve geçici dosyalar
+.vscode/
+.idea/
+*.swp
+*.tmp
+*.log
+*.zip
