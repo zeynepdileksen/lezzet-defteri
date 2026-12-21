@@ -1157,3 +1157,173 @@ body.modal-acik {
   font-size: 0.85rem;
   color: var(--renk-metin-ikincil);
 }
+
+/* 15. Mobil Hamburger Menü (Mobile-First Varsayılan: < 600px) */
+.ana-nav {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  padding: var(--bosluk-sm) var(--bosluk-md) var(--bosluk-md);
+  background-color: var(--renk-yuzey);
+  border-bottom: 1px solid var(--renk-kenarlik);
+  box-shadow: var(--golge-kart-hover);
+}
+
+.ana-nav.acik {
+  display: block;
+  animation: kart-giris 200ms ease;
+}
+
+.nav-liste {
+  flex-direction: column;
+}
+
+.menu-btn .ikon-kapat {
+  display: none;
+}
+
+.menu-btn.acik .ikon-menu {
+  display: none;
+}
+
+.menu-btn.acik .ikon-kapat {
+  display: block;
+}
+
+.kart-alt {
+  flex-wrap: wrap;
+}
+
+/* 16. Tablet Kırılma Noktası (600px – 1024px) */
+@media (min-width: 600px) {
+  .kapsayici {
+    padding-inline: var(--bosluk-lg);
+  }
+
+  .menu-btn {
+    display: none;
+  }
+
+  .ana-nav {
+    display: block;
+    position: static;
+    padding: 0;
+    background-color: transparent;
+    border-bottom: none;
+    box-shadow: none;
+  }
+
+  .nav-liste {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.2rem;
+  }
+
+  .nav-link {
+    padding: 0.45rem 0.65rem;
+    font-size: 0.92rem;
+    white-space: nowrap;
+  }
+
+  .bolum-baslik {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+
+  .kategori-izgara {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tarif-izgara {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .kontrol-cubugu {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .siralama-kutusu .secim-alani {
+    width: auto;
+    min-width: 195px;
+  }
+
+  .filtre-satiri {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .footer-ic {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .footer-telif {
+    width: 100%;
+    padding-top: var(--bosluk-md);
+    border-top: 1px solid var(--renk-kenarlik);
+  }
+}
+
+/* 17. Masaüstü Kırılma Noktası (> 1024px) */
+@media (min-width: 1025px) {
+  .nav-liste {
+    gap: var(--bosluk-xs);
+  }
+
+  .nav-link {
+    padding: 0.55rem 0.95rem;
+    font-size: 0.98rem;
+  }
+
+  .hero {
+    padding-block: var(--bosluk-2xl);
+  }
+
+  .hero-ic {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: var(--bosluk-2xl);
+  }
+
+  .bolum {
+    padding-block: var(--bosluk-2xl);
+  }
+
+  .kategori-izgara {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .tarif-izgara {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .iletisim-duzen {
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+}
+
+/* 18. Hareket Azaltma Tercihi (Erişilebilirlik) */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .tarif-kart.gorunur-bekliyor {
+    opacity: 1;
+    transform: none;
+  }
+}
