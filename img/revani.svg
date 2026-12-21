@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Şerbetli irmik revani illüstrasyonu">
+  <rect width="400" height="300" fill="#fbf0d9"/>
+  <circle cx="70" cy="60" r="70" fill="#f2be42" opacity="0.22"/>
+  <ellipse cx="200" cy="212" rx="140" ry="52" fill="#2b211a" opacity="0.14"/>
+  <ellipse cx="200" cy="196" rx="136" ry="50" fill="#ffffff" stroke="#d9cbb8" stroke-width="4"/>
+  <!-- Revani dilimi 3D -->
+  <polygon points="118,162 204,116 286,158 200,204" fill="#e8a43a" stroke="#b8781b" stroke-width="2.5"/>
+  <polygon points="118,162 200,204 200,226 118,184" fill="#c9801e" stroke="#9e6214" stroke-width="2"/>
+  <polygon points="200,204 286,158 286,180 200,226" fill="#d99028" stroke="#9e6214" stroke-width="2"/>
+  <!-- Şerbet parıltısı -->
+  <polygon points="134,162 204,125 270,158 200,194" fill="#f7c863" opacity="0.45"/>
+  <!-- Antep fıstığı ve hindistan cevizi -->
+  <circle cx="202" cy="158" r="16" fill="#639638"/>
+  <circle cx="196" cy="154" r="4" fill="#82b84e"/>
+  <circle cx="208" cy="160" r="3.5" fill="#4f7c29"/>
+  <g fill="#ffffff" opacity="0.9">
+    <circle cx="176" cy="152" r="2.5"/>
+    <circle cx="228" cy="154" r="2.5"/>
+    <circle cx="190" cy="176" r="2.4"/>
+    <circle cx="218" cy="142" r="2.4"/>
+    <circle cx="200" cy="136" r="2.2"/>
+  </g>
+  <!-- Limon kabuğu kıvrımı -->
+  <path d="M292 214 A28 28 0 0 1 344 208 Z" fill="#f5c93d" stroke="#d49b16" stroke-width="3"/>
+</svg>

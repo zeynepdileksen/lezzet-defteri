@@ -144,7 +144,7 @@ function modalIcerigiOlustur(icerikAlani, tarif) {
     favMetin.textContent = yeniDurum
       ? "Favorilerden Çıkar"
       : "Favorilere Ekle";
-    favoriButonlariniEsitle(tarif.id, yeniDurum);
+    favoriButonlariniEsitle(tarif.id, yeniDurum, tarif.baslik);
     if (typeof modalFavoriGeriCagirma === "function") {
       modalFavoriGeriCagirma(tarif, yeniDurum);
     }

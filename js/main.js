@@ -335,13 +335,21 @@ function tarifKartiOlustur(tarif, secenekler) {
 }
 
 // Sayfadaki tüm kartların favori buton durumlarını localStorage ile eşitler
-function favoriButonlariniEsitle(tarifId, aktifMi) {
+function favoriButonlariniEsitle(tarifId, aktifMi, tarifBaslik) {
   const butonlar = document.querySelectorAll(
     '.favori-btn[data-favori-id="' + tarifId + '"]'
   );
   butonlar.forEach(function (buton) {
     buton.classList.toggle("aktif", aktifMi);
     buton.setAttribute("aria-pressed", String(aktifMi));
+    if (tarifBaslik) {
+      buton.setAttribute(
+        "aria-label",
+        aktifMi
+          ? tarifBaslik + " tarifini favorilerden çıkar"
+          : tarifBaslik + " tarifini favorilere ekle"
+      );
+    }
   });
 }
 

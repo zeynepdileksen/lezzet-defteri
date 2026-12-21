@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Anne köftesi illüstrasyonu">
+  <rect width="400" height="300" fill="#f7ebd9"/>
+  <circle cx="340" cy="60" r="65" fill="#b84224" opacity="0.14"/>
+  <ellipse cx="200" cy="176" rx="146" ry="74" fill="#2b211a" opacity="0.14"/>
+  <ellipse cx="200" cy="160" rx="142" ry="70" fill="#ffffff" stroke="#d9cbb8" stroke-width="4"/>
+  <ellipse cx="200" cy="160" rx="122" ry="54" fill="#f6efe6"/>
+  <!-- Domates ve köz biber -->
+  <circle cx="256" cy="134" r="22" fill="#de4231" stroke="#b92f20" stroke-width="3"/>
+  <circle cx="256" cy="134" r="14" fill="#ef6b58" opacity="0.6"/>
+  <path d="M110 132 Q155 110 190 128" fill="none" stroke="#4a8c3c" stroke-width="14" stroke-linecap="round"/>
+  <path d="M126 128 L174 124" stroke="#2c1d13" stroke-width="3" stroke-dasharray="4 8" stroke-linecap="round" opacity="0.5"/>
+  <!-- Köfteler -->
+  <g stroke="#542c1a" stroke-width="2">
+    <ellipse cx="148" cy="168" rx="34" ry="20" fill="#7c4228"/>
+    <ellipse cx="208" cy="158" rx="35" ry="20" fill="#8b4b2e"/>
+    <ellipse cx="258" cy="176" rx="32" ry="19" fill="#753d24"/>
+    <ellipse cx="188" cy="190" rx="35" ry="19" fill="#84472b"/>
+  </g>
+  <!-- Izgara izleri -->
+  <g stroke="#422011" stroke-width="3" stroke-linecap="round" opacity="0.65">
+    <path d="M134 162 L152 174"/>
+    <path d="M148 158 L166 170"/>
+    <path d="M194 152 L212 164"/>
+    <path d="M210 148 L226 160"/>
+    <path d="M174 184 L192 196"/>
+    <path d="M192 180 L208 192"/>
+  </g>
+  <ellipse cx="122" cy="192" rx="12" ry="6" transform="rotate(-24 122 192)" fill="#4c913b"/>
+  <ellipse cx="136" cy="198" rx="11" ry="5" transform="rotate(18 136 198)" fill="#62a452"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Karamelize kazandibi illüstrasyonu">
+  <rect width="400" height="300" fill="#f5e9dc"/>
+  <circle cx="330" cy="240" r="80" fill="#7d4724" opacity="0.14"/>
+  <ellipse cx="200" cy="206" rx="146" ry="54" fill="#2b211a" opacity="0.14"/>
+  <ellipse cx="200" cy="192" rx="142" ry="52" fill="#fffaf3" stroke="#d6c6b3" stroke-width="4"/>
+  <!-- Rulo kazandibi 1 -->
+  <rect x="108" y="136" width="166" height="44" rx="22" fill="#fdf5e6" stroke="#c9b498" stroke-width="2"/>
+  <path d="M108 148 Q190 120 274 148 L274 162 Q190 142 108 162 Z" fill="#5e2c14"/>
+  <ellipse cx="268" cy="158" rx="12" ry="20" fill="#f5e8d0" stroke="#c9b498" stroke-width="2"/>
+  <ellipse cx="268" cy="158" rx="6" ry="11" fill="#6b3419"/>
+  <!-- Rulo kazandibi 2 -->
+  <rect x="128" y="166" width="166" height="44" rx="22" fill="#fdf5e6" stroke="#c9b498" stroke-width="2"/>
+  <path d="M128 178 Q210 150 294 178 L294 192 Q210 172 128 192 Z" fill="#6e361a"/>
+  <ellipse cx="288" cy="188" rx="12" ry="20" fill="#f5e8d0" stroke="#c9b498" stroke-width="2"/>
+  <ellipse cx="288" cy="188" rx="6" ry="11" fill="#6b3419"/>
+  <!-- Tarçın serpintisi -->
+  <g fill="#8c4e2a" opacity="0.8">
+    <circle cx="152" cy="144" r="2.2"/>
+    <circle cx="182" cy="138" r="2"/>
+    <circle cx="212" cy="142" r="2.2"/>
+    <circle cx="176" cy="174" r="2.2"/>
+    <circle cx="216" cy="168" r="2"/>
+    <circle cx="244" cy="176" r="2.2"/>
+  </g>
+</svg>

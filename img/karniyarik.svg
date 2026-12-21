@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Fırında karnıyarık illüstrasyonu">
+  <rect width="400" height="300" fill="#f3e5db"/>
+  <circle cx="65" cy="65" r="70" fill="#6b3475" opacity="0.14"/>
+  <circle cx="345" cy="240" r="80" fill="#d94e32" opacity="0.14"/>
+  <!-- Fırın tabağı -->
+  <ellipse cx="200" cy="176" rx="150" ry="76" fill="#2b211a" opacity="0.14"/>
+  <ellipse cx="200" cy="162" rx="146" ry="72" fill="#fffaf3" stroke="#d9cbb8" stroke-width="4"/>
+  <ellipse cx="200" cy="162" rx="126" ry="56" fill="#e6926c" opacity="0.35"/>
+  <!-- Patlıcan 1 -->
+  <path d="M95 142 Q200 94 305 142 Q200 182 95 142 Z" fill="#46204f"/>
+  <ellipse cx="200" cy="140" rx="68" ry="16" fill="#7d3b20"/>
+  <circle cx="176" cy="138" r="10" fill="#d93c2b"/>
+  <circle cx="222" cy="138" r="10" fill="#d93c2b"/>
+  <path d="M168 126 Q200 116 232 126" fill="none" stroke="#4c913b" stroke-width="7" stroke-linecap="round"/>
+  <!-- Patlıcan 2 -->
+  <path d="M95 186 Q200 142 305 186 Q200 226 95 186 Z" fill="#52265c"/>
+  <ellipse cx="200" cy="184" rx="68" ry="16" fill="#8b4326"/>
+  <circle cx="178" cy="182" r="10" fill="#e04634"/>
+  <circle cx="224" cy="182" r="10" fill="#e04634"/>
+  <path d="M168 170 Q200 160 232 170" fill="none" stroke="#58a346" stroke-width="7" stroke-linecap="round"/>
+  <!-- Maydanoz -->
+  <circle cx="150" cy="140" r="3" fill="#4c913b"/>
+  <circle cx="250" cy="140" r="3" fill="#4c913b"/>
+  <circle cx="154" cy="184" r="3" fill="#4c913b"/>
+  <circle cx="248" cy="184" r="3" fill="#4c913b"/>
+</svg>

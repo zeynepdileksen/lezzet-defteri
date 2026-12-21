@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Klasik domatesli menemen illüstrasyonu">
+  <rect width="400" height="300" fill="#fae8d4"/>
+  <circle cx="65" cy="60" r="65" fill="#e04e32" opacity="0.16"/>
+  <!-- Bakır sahan kulpları -->
+  <path d="M72 162 C44 162 44 128 76 132" fill="none" stroke="#c9933a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M328 162 C356 162 356 128 324 132" fill="none" stroke="#c9933a" stroke-width="10" stroke-linecap="round"/>
+  <!-- Bakır sahan gövdesi -->
+  <ellipse cx="200" cy="190" rx="134" ry="56" fill="#2b211a" opacity="0.15"/>
+  <ellipse cx="200" cy="170" rx="130" ry="62" fill="#c76938" stroke="#8a3d1c" stroke-width="5"/>
+  <ellipse cx="200" cy="162" rx="116" ry="52" fill="#d94e2c"/>
+  <!-- Yumurta girdapları -->
+  <path d="M130 156 Q165 130 202 158 Q232 180 264 148" fill="none" stroke="#f7d674" stroke-width="22" stroke-linecap="round"/>
+  <path d="M150 182 Q192 162 232 186" fill="none" stroke="#fff2c2" stroke-width="15" stroke-linecap="round"/>
+  <!-- Domates parçaları -->
+  <g fill="#c92e1e">
+    <circle cx="152" cy="144" r="10"/>
+    <circle cx="222" cy="138" r="11"/>
+    <circle cx="248" cy="176" r="10"/>
+    <circle cx="176" cy="192" r="9"/>
+  </g>
+  <!-- Yeşil biber halkaları -->
+  <g fill="none" stroke="#4c9c3a" stroke-width="5">
+    <circle cx="192" cy="152" r="9"/>
+    <circle cx="136" cy="172" r="8"/>
+    <circle cx="256" cy="148" r="8"/>
+    <circle cx="212" cy="178" r="7"/>
+  </g>
+  <circle cx="186" cy="136" r="3" fill="#8f1e14"/>
+  <circle cx="236" cy="162" r="2.8" fill="#8f1e14"/>
+</svg>
