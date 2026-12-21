@@ -48,34 +48,34 @@ Kullanıcıların Çorba, Ana Yemek, Tatlı ve Kahvaltı kategorilerinde 12 ger�
 |---|---|---|
 | En az 3 ayrı sayfa (4 sayfa: Ana Sayfa, Tarifler, Favoriler, İletişim) | `index.html`, `tarifler.html`, `favoriler.html`, `iletisim.html` | 1 |
 | Ortak gezinme menüsü ve aktif sayfa vurgusu (`aria-current="page"`) | `index.html` | 18–62, 35 |
-| Semantik etiketler (`header`, `nav`, `main`, `section`, `article`, `footer`) | `index.html` | 18, 33, 65, 66, 141 (`article`: `js/main.js`: 249) |
+| Semantik etiketler (`header`, `nav`, `main`, `section`, `article`, `footer`) | `index.html` | 18, 33, 65, 66, 141 (`article`: `js/main.js`: 244) |
 | Meta viewport etiketi | `index.html` | 5 |
 | Skip-link ("İçeriğe geç") | `index.html` | 16 |
 | Doğrulama nitelikli iletişim formu (`required`, `type="email"`, `minlength`, `pattern`, `select`, `textarea`) | `iletisim.html` | 95, 104–156 |
-| Görsellerde anlamlı `alt` metni ve `loading="lazy"` | `index.html` / `js/main.js` | 85 / 253–255 |
+| Görsellerde anlamlı `alt` metni ve `loading="lazy"` | `index.html` / `js/main.js` | 85 / 252–255 |
 | Tek harici stil dosyası | `css/style.css` | 1–1334 |
 | CSS değişkenleri (`:root`) ve karanlık tema (`[data-theme="dark"]`) | `css/style.css` | 6–49, 51–78 |
-| Flexbox kullanımı | `css/style.css` | 92, 233, 268, 308, 414 |
-| CSS Grid kullanımı | `css/style.css` | 389, 495, 632, 976 |
+| Flexbox kullanımı | `css/style.css` | 92, 234, 269, 309, 415 |
+| CSS Grid kullanımı | `css/style.css` | 390, 496, 633, 977 |
 | En az 2 kırılma noktalı medya sorgusu (mobile-first: tablet & masaüstü) | `css/style.css` | 1205, 1280 |
 | Mobilde açılıp kapanan hamburger menü (`classList` ile) | `css/style.css` / `js/main.js` | 1165–1198 / 83–114 |
 | Geçiş (`transition`) ve `@keyframes` animasyonları | `css/style.css` | 100, 205–220 |
 | `:hover`, `:focus` ve `:focus-visible` durumları | `css/style.css` | 148, 160–164 |
 | Hareket azaltma tercihi (`prefers-reduced-motion`) | `css/style.css` | 1317–1334 |
 | Harici JS dosyaları (`defer` ile; tema başlatıcı `head` içinde) | `index.html` | 12, 187–190 |
-| `addEventListener` ile çoklu olay (`click`, `submit`, `input`, `change`, `keydown`) | `js/tarifler.js` / `js/form.js` / `js/main.js` | 190, 198, 431, 436 / 190 / 70, 97 |
-| JSON verisinden `createElement` ve `textContent` ile dinamik kart oluşturma | `js/main.js` | 13–21, 249–335 |
+| `addEventListener` ile çoklu olay (`click`, `submit`, `input`, `change`, `keydown`) | `js/tarifler.js` / `js/form.js` / `js/main.js` | 190, 198, 431, 436 / 189 / 70, 97 |
+| JSON verisinden `createElement` ve `textContent` ile dinamik kart oluşturma | `js/main.js` | 13–21, 241–335 |
 | Arama (debounce 250 ms), kategori filtresi ve sıralama | `js/tarifler.js` | 7, 21–30, 263–305, 425–454 |
 | Sonuç sayısı ve "Tarif bulunamadı" boş durumu | `tarifler.html` / `js/tarifler.js` | 105 / 366–389 |
-| `classList` ile karanlık mod, menü, modal ve favori aktif durumu | `js/main.js` / `js/tarifler.js` | 93–94, 280 / 66, 180 |
+| `classList` ile karanlık mod, menü, modal ve favori aktif durumu | `js/main.js` / `js/tarifler.js` | 92–93, 278 / 65, 176 |
 | Erişilebilir detay modalı (`role="dialog"`, `aria-modal`, `Escape`, focus trap) | `index.html` / `js/tarifler.js` | 176 / 33–74, 165–208 |
 | `async/await` ve `fetch('data.json')` ile veri çekme (`response.ok` kontrolü) | `js/main.js` | 194–220 |
 | Yükleniyor spinner'ı ve hata durumu + "Tekrar dene" butonu | `js/main.js` | 136–173 |
 | `?hata=1` hata testi yolu | `js/main.js` | 188–199 |
 | `file://` durumunda yedek veri fallback'i (`js/yedek-veri.js`) | `js/main.js` | 214–217 |
-| `localStorage` yardımcıları (sabit anahtar adları, `try/catch`, güvenli `JSON.parse`) | `js/storage.js` | 7–135 |
+| `localStorage` yardımcıları (sabit anahtar adları, `try/catch`, güvenli `JSON.parse`) | `js/storage.js` | 7–145 |
 | Erken tema başlatma (yanıp sönme önleyici + `prefers-color-scheme`) | `js/tema-baslat.js` | 7–27 |
-| Favoriler sayfası ve anında kart kaldırma | `js/favoriler.js` | 8–104 |
+| Favoriler sayfası ve anında kart kaldırma | `js/favoriler.js` | 8–122 |
 | Form doğrulama (`preventDefault`, alan altı hata, `aria-invalid`, ilk hatalı alana odak) | `js/form.js` | 14–78, 189–205 |
 | Başarılı gönderimde `textContent` ile geri bildirim ve taslak temizleme | `js/form.js` | 207–221 |
 | Otomatik form taslağı kaydetme / geri yükleme | `js/form.js` | 115–160 |
