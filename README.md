@@ -139,7 +139,4 @@ Bu projenin HTML, CSS, JavaScript dosyalarının, `data.json` tarif içeriklerin
 2. **VS Code Live Server ile:** `index.html` dosyasına sağ tıklayıp **"Open with Live Server"** seçeneğini kullanın.
 
 ### GitHub Pages ile Yayına Alma
-1. Projeyi bir GitHub deposuna yükleyin (`git remote add origin <repo-adresi>` ve `git push -u origin main`).
-2. GitHub deposunda **Settings → Pages** bölümüne gidin.
-3. **Source** altında **Deploy from a branch** seçin, dal olarak **`main`**, klasör olarak **`/ (root)`** belirleyip kaydedin.
-4. Birkaç dakika içinde oluşturulan canlı site bağlantısını bu README dosyasının en üstündeki **"Canlı site"** satırına ekleyin.
+Site GitHub Pages ile yayınlanmıştır: https://zeynepdileksen.github.io/lezzet-defteri/
