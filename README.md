@@ -1,5 +1,5 @@
-Canlı site: (GitHub Pages linki buraya eklenecek)
-GitHub deposu: (repo linki buraya eklenecek)
+Canlı site: https://zeynepdileksen.github.io/lezzet-defteri/
+GitHub deposu: https://github.com/zeynepdileksen/lezzet-defteri
 
 # Lezzet Defteri — CEN303 Final Projesi
 
@@ -93,19 +93,39 @@ Harici API kullanılmamaktadır. Tarif verisi projedeki yerel `data.json` dosyas
 
 ## Ekran Görüntüleri
 
-> Ekran görüntüleri `img/` klasörüne eklendikten sonra aşağıdaki görseller otomatik görüntülenecektir.
+<Aşağıda ana sayfa, tarifler, favoriler ve iletişim sayfalarının telefon (375 px) ve masaüstü görünümleri yer almaktadır.
 
 ### Masaüstü Görünümü
-- Ana Sayfa: `![Ana Sayfa Masaüstü](img/ekran-masaustu-ana-sayfa.png)`
-- Tarifler: `![Tarifler Masaüstü](img/ekran-masaustu-tarifler.png)`
-- Favoriler: `![Favoriler Masaüstü](img/ekran-masaustu-favoriler.png)`
-- İletişim: `![İletişim Masaüstü](img/ekran-masaustu-iletisim.png)`
+**Ana sayfa**
+![Masaüstü - Ana sayfa (1)](img/masaustu-index-1.png)
+![Masaüstü - Ana sayfa (2)](img/masaustu-index-2.png)
+![Masaüstü - Ana sayfa (3)](img/masaustu-index-3.png)
+
+**Tarifler**
+![Masaüstü - Tarifler (1)](img/masaustu-tarifler-1.png)
+![Masaüstü - Tarifler (2)](img/masaustu-tarifler-2.png)
+![Masaüstü - Tarifler (3)](img/masaustu-tarifler-3.png)
+![Masaüstü - Tarifler (4)](img/masaustu-tarifler-4.png)
+
+**Favoriler**
+![Masaüstü - Favoriler](img/masaustu-favoriler.png)
+
+**İletişim**
+![Masaüstü - İletişim (1)](img/masaustu-iletisim-1.png)
+![Masaüstü - İletişim (2)](img/masaustu-iletisim-2.png)
 
 ### Telefon Görünümü
-- Ana Sayfa: `![Ana Sayfa Telefon](img/ekran-telefon-ana-sayfa.png)`
-- Tarifler: `![Tarifler Telefon](img/ekran-telefon-tarifler.png)`
-- Favoriler: `![Favoriler Telefon](img/ekran-telefon-favoriler.png)`
-- İletişim: `![İletişim Telefon](img/ekran-telefon-iletisim.png)`
+**Ana sayfa**
+![Telefon - Ana sayfa](img/telefon-index.png)
+
+**Tarifler**
+![Telefon - Tarifler](img/telefon-tarifler.png)
+
+**Favoriler**
+![Telefon - Favoriler](img/telefon-favoriler.png)
+
+**İletişim**
+![Telefon - İletişim](img/telefon-iletisim.png)
 
 ## Yapay Zekâ Kullanımı
 
