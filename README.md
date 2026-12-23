@@ -93,7 +93,7 @@ Harici API kullanılmamaktadır. Tarif verisi projedeki yerel `data.json` dosyas
 
 ## Ekran Görüntüleri
 
-<Aşağıda ana sayfa, tarifler, favoriler ve iletişim sayfalarının telefon (375 px) ve masaüstü görünümleri yer almaktadır.
+Aşağıda ana sayfa, tarifler, favoriler ve iletişim sayfalarının telefon (375 px) ve masaüstü görünümleri yer almaktadır.
 
 ### Masaüstü Görünümü
 **Ana sayfa**
@@ -129,7 +129,7 @@ Harici API kullanılmamaktadır. Tarif verisi projedeki yerel `data.json` dosyas
 
 ## Yapay Zekâ Kullanımı
 
-Bu projenin HTML, CSS, JavaScript dosyalarının, `data.json` tarif içeriklerinin ve SVG illüstrasyonlarının büyük bölümü **Antigravity (Gemini)** yapay zekâ asistanı yardımıyla üretilmiştir. Üretilen tüm kodlar tarafımdan incelenmiş, test edilmiş ve gereksinimlerle uyumu doğrulanmıştır. Yapay zekâ aracı yalnızca kod yazımı, tasarım yapısı, erişilebilirlik kurgusu, dokümantasyon ve test senaryolarının hazırlanmasında kullanılmıştır.
+Bu projenin HTML, CSS, JavaScript dosyalarının, `data.json` tarif içeriklerinin ve SVG illüstrasyonlarının büyük bölümü **Antigravity (Gemini)** yapay zekâ asistanı yardımıyla üretilmiştir. Üretilen tüm kodlar tarafımdan incelenmiş ve kontrol edilmiştir. Yapay zekâ aracı yalnızca kod yazımı, tasarım yapısı, erişilebilirlik kurgusu, dokümantasyon ve test senaryolarının hazırlanmasında kullanılmıştır.
 
 ## Yerelde Çalıştırma ve Yayına Alma
 
